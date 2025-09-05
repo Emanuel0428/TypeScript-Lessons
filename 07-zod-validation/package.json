@@ -1,0 +1,19 @@
+{
+  "name": "07-zod-validation",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "ts-node src/index.ts",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "express": "*",
+    "zod": "*"
+  },
+  "devDependencies": {
+    "typescript": "*",
+    "ts-node": "*",
+    "@types/express": "*",
+    "@types/node": "*"
+  }
+}

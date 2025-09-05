@@ -1,0 +1,20 @@
+{
+  "name": "09-cors",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "ts-node src/index.ts",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "express": "*",
+    "cors": "*"
+  },
+  "devDependencies": {
+    "typescript": "*",
+    "ts-node": "*",
+    "@types/express": "*",
+    "@types/node": "*",
+    "@types/cors": "*"
+  }
+}
